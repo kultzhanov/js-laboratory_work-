@@ -1,0 +1,20 @@
+{
+  "name": "js-course-rpg",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "start": "node task.cjs",
+    "test": "jest --runInBand --coverage"
+  },
+  "devDependencies": {
+    "jest": "30.2.0"
+  },
+  "jest": {
+    "collectCoverageFrom": ["task.cjs"],
+    "coverageThreshold": {
+      "global": {
+        "lines": 70
+      }
+    }
+  }
+}
